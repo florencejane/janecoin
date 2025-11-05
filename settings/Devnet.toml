@@ -1,0 +1,8 @@
+[network]
+name = "devnet"
+
+[accounts]
+# Deterministic devnet accounts (for local use only)
+deployer = { mnemonic = "sample split bamboo west visual approve brain fox arch impact relief smile", balance = 100_000_000_000_000 }
+wallet_1 = { mnemonic = "sadness saddle exotic casual hobby bless habit gallery sunset history buyer lamp", balance = 50_000_000_000_000 }
+wallet_2 = { mnemonic = "artwork dish attract fabric cable wisdom license another kite wrap tornado flock", balance = 50_000_000_000_000 }

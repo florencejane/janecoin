@@ -1,0 +1,14 @@
+[project]
+name = "janecoin"
+description = "SIP-010 fungible token implementation for Janecoin"
+authors = ["Anthony"]
+
+[contracts.sip010-ft-trait]
+path = "contracts/sip010-ft-trait.clar"
+clarity_version = 2
+epoch = "2.1"
+
+[contracts.janecoin]
+path = "contracts/janecoin.clar"
+clarity_version = 2
+epoch = "2.1"
